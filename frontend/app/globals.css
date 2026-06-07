@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #080b12; color: white; }
+button, input, select, textarea { font: inherit; }
+.container { max-width: 1180px; margin: 0 auto; padding: 32px; }
+.hero { padding: 38px; border: 1px solid rgba(255,255,255,.12); border-radius: 28px; background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.04)); }
+.badge { display:inline-block; padding: 8px 12px; border-radius: 999px; background: rgba(255,255,255,.12); color: #d7e0ff; font-size: 14px; }
+h1 { font-size: 52px; line-height: 1; margin: 18px 0; letter-spacing: -2px; }
+p { color: #c7cee3; line-height: 1.6; }
+.grid { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
+.card { padding: 24px; border: 1px solid rgba(255,255,255,.12); border-radius: 22px; background: rgba(255,255,255,.06); min-height: 180px; }
+.card h3 { margin-top:0; }
+.btn { cursor:pointer; border:0; border-radius: 14px; padding: 13px 16px; background: white; color:#080b12; font-weight:700; }
+.btn.secondary { background: rgba(255,255,255,.12); color:white; border: 1px solid rgba(255,255,255,.16); }
+.actions { display:flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+.panel { margin-top: 24px; padding: 24px; border-radius: 22px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
+.input { width:100%; padding: 14px; margin: 8px 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.08); color:white; }
+textarea.input { min-height: 130px; }
+@media (max-width: 820px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 38px; } }
